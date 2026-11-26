@@ -1,0 +1,6 @@
+{
+  "model": "gemma4:31b-it-q4_K_M",
+  "en_yuksek_vram_mib": 24193,
+  "ollama_ps": "NAME                    ID              SIZE      PROCESSOR    CONTEXT    RUNNER      UNTIL              \ngemma4:31b-it-q4_K_M    17ba34c06c80    2.8 GB    100% GPU     131072     llamacpp    4 minutes from now    \n",
+  "tarih": "2026-11-26T19:58:46.350Z"
+}
